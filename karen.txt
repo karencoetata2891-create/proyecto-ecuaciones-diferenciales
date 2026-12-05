@@ -1,0 +1,24 @@
+REPORTE DE RESOLUCIÓN - SOLUCIONADOR DE EDOS
+============================================================
+
+MÉTODO: 1. Variables separables
+============================================================
+[Paso 1] Forma separable identificada
+    dy/dx = (x) · (y)
+[Paso 2] Separación de variables
+    [1 / (y)] dy = (x) dx
+[Paso 3] Integración respecto a y
+    ∫ [1 / (y)] dy = log(y)
+[Paso 4] Integración respecto a x
+    ∫ (x) dx = x**2/2 + C
+[Paso 5] Igualación de primitivas
+    log(y) = x**2/2 + C
+[General] Solución general obtenida
+    Eq(y(x), C1*exp(x**2/2))
+[Particular] Solución particular con y(0) = 1
+    Eq(y(x), exp(x**2/2))
+[Chequeo] Comprobación automática en la EDO
+    Verificada (dy/dx - f(x,y) = 0)
+------------------------------------------------------------
+RESULTADO FINAL: Eq(y(x), exp(x**2/2))
+VERIFICACIÓN SIMBÓLICA: Verificada (dy/dx - f(x,y) = 0)
